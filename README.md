@@ -19,11 +19,17 @@ Je hebt [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) 
 
 Een nieuwe versie verschijnt daar vanzelf als **Update**.
 
+## Nieuw in 0.1.20: Instellingen > Testen
+
+- **Christelijke films en series:** een lijst die zichzelf bijwerkt. Er zitten geen streams in; je andere add-ons zoeken de titels op.
+- **Titels in je eigen taal:** toont wat add-ons aanbieden in de taal van de app, via [TMDB](https://www.themoviedb.org). Je hebt er een eigen TMDB-sleutel voor nodig.
+- **Probleem melden:** een QR-code naar een ingevulde melding op je telefoon.
+
 ## Waar werkt het op?
 
 | webOS | Stand |
 |---|---|
-| 6 (2021) | De vorige versie (0.1.18) is getest op een LG OLED G1 |
+| 6 (2021) | Versie 0.1.18 is getest op een LG OLED G1, deze versie nog niet |
 | 26 (versie 11.2) | Zou moeten werken, nog niet op een tv getest |
 | Andere versies | Niet getest |
 
@@ -42,7 +48,9 @@ Het script controleert de tv en de app, start de app en stelt een paar vragen ov
 
 ## Iets werkt niet?
 
-Maak een melding bij [Issues](https://github.com/jochemdu/egn-test/issues) met het tv-model, de webOS-versie, de versie van de app en wat je deed. Heb je het testscript gedraaid, zet dan het verslag erbij.
+Het makkelijkst gaat het in de app: **Instellingen > Testen > Probleem melden**. Scan de QR-code met je telefoon, schrijf op wat er misging en verstuur de melding op GitHub. Het logboek van de app staat er dan al bij.
+
+Lukt dat niet, maak dan zelf een melding bij [Issues](https://github.com/jochemdu/egn-test/issues) met het tv-model, de webOS-versie, de versie van de app en wat je deed. Heb je het testscript gedraaid, zet dan het verslag erbij.
 
 **Let op:** meldingen zijn openbaar. Zet er geen add-on-adressen, wachtwoorden of e-mailadressen in. In het adres van een add-on zit vaak een persoonlijke sleutel.
 
