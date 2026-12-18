@@ -19,17 +19,17 @@ Je hebt [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) 
 
 Een nieuwe versie verschijnt daar vanzelf als **Update**.
 
-## Nieuw in 0.1.20: Instellingen > Testen
+## Nieuw: Instellingen > Testen
 
 - **Christelijke films en series:** een lijst die zichzelf bijwerkt. Er zitten geen streams in; je andere add-ons zoeken de titels op.
-- **Titels in je eigen taal:** toont wat add-ons aanbieden in de taal van de app, via [TMDB](https://www.themoviedb.org). Je hebt er een eigen TMDB-sleutel voor nodig.
+- **Taal van titels:** toont wat add-ons aanbieden in het Nederlands of Engels, via [TMDB](https://www.themoviedb.org). Je hebt er een eigen gratis TMDB-sleutel voor nodig; de app vraagt erom.
 - **Probleem melden:** een QR-code naar een ingevulde melding op je telefoon.
 
 ## Waar werkt het op?
 
 | webOS | Stand |
 |---|---|
-| 6 (2021) | Versie 0.1.18 is getest op een LG OLED G1, deze versie nog niet |
+| 6 (2021) | Versie 0.1.18 is getest op een LG OLED G1; bijwerken via Homebrew Channel werkt daar ook |
 | 26 (versie 11.2) | Zou moeten werken, nog niet op een tv getest |
 | Andere versies | Niet getest |
 
