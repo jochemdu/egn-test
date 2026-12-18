@@ -19,7 +19,11 @@ Je hebt [Homebrew Channel](https://github.com/webosbrew/webos-homebrew-channel) 
 
 Een nieuwe versie verschijnt daar vanzelf als **Update**.
 
-## Nieuw: Instellingen > Testen
+## Nieuw
+
+- **Add-ons aan en uit:** zet een add-on tijdelijk uit zonder hem te verwijderen (Add-ons, RECHTS op de afstandsbediening).
+
+### Instellingen > Testen
 
 - **Christelijke films en series:** een lijst die zichzelf bijwerkt. Er zitten geen streams in; je andere add-ons zoeken de titels op.
 - **Taal van titels:** toont wat add-ons aanbieden in het Nederlands of Engels, via [TMDB](https://www.themoviedb.org). Je hebt er een eigen gratis TMDB-sleutel voor nodig; de app vraagt erom.
