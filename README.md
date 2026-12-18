@@ -21,6 +21,7 @@ Een nieuwe versie verschijnt daar vanzelf als **Update**.
 
 ## Nieuw
 
+- **Torrents:** de streamlijst toont wie een torrent nu aanbiedt, en zet dode torrents achteraan. De app gebruikt de trackers van al je add-ons.
 - **Add-ons aan en uit:** zet een add-on tijdelijk uit zonder hem te verwijderen (Add-ons, RECHTS op de afstandsbediening).
 
 ### Instellingen > Testen
