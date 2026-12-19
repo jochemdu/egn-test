@@ -9158,6 +9158,7 @@ Copyright notices are retained in src/* files where relevant.
 
 ==============================================================================
 librqbit 9.1.0 (Apache-2.0) https://github.com/ikatson/rqbit
+librqbit-peer-protocol 9.1.0 (Apache-2.0) https://github.com/ikatson/rqbit
 librqbit-utp 0.7.0 (Apache-2.0) https://github.com/ikatson/librqbit-utp
 ==============================================================================
 
@@ -15538,7 +15539,6 @@ librqbit-clone-to-owned 9.1.0 (Apache-2.0)
 librqbit-core 9.1.0 (Apache-2.0) https://github.com/ikatson/rqbit
 librqbit-dht 9.1.0 (Apache-2.0) https://github.com/ikatson/rqbit
 librqbit-lsd 9.1.0 (Apache-2.0) https://github.com/ikatson/rqbit
-librqbit-peer-protocol 9.1.0 (Apache-2.0) https://github.com/ikatson/rqbit
 librqbit-sha1-wrapper 9.1.0 (Apache-2.0) https://github.com/ikatson/rqbit
 librqbit-tracker-comms 9.1.0 (Apache-2.0) https://github.com/ikatson/rqbit
 librqbit-upnp 9.1.0 (Apache-2.0) https://github.com/ikatson/rqbit
