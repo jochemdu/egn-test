@@ -1,16 +1,18 @@
 {
-  "version": "0.1.34",
+  "version": "0.1.35",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "The app tells when there is a new version, and installs it itself with one press",
-      "Settings > Testing > Update by Itself: it updates on its own when nobody watches",
-      "Add-ons > Recommended: ten add-ons that work at once, with what each is good for"
+      "YELLOW in the player, or the new SOURCES button: switch a film to another stream at the same moment",
+      "\"No seeds now\" is only said when enough trackers answered",
+      "Add-ons opens at once, and the public list has all of them",
+      "The Board no longer stops while your Library comes in"
     ],
     "nl": [
-      "De app meldt een nieuwe versie en installeert die zelf, met één druk op de knop",
-      "Instellingen > Testen > Vanzelf bijwerken: hij werkt zichzelf bij als er niemand kijkt",
-      "Add-ons > Aanbevolen: tien add-ons die meteen werken, met wat je eraan hebt"
+      "GEEL in de speler, of de nieuwe knop BRONNEN: ga met een film op hetzelfde punt verder in een andere stream",
+      "\"No seeds now\" staat er alleen nog als genoeg trackers hebben geantwoord",
+      "Add-ons opent meteen, en de openbare lijst is nu compleet",
+      "Het dashboard blijft niet meer hangen terwijl je bibliotheek binnenkomt"
     ]
   }
 }
