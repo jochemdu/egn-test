@@ -1,0 +1,154 @@
+{
+  "addons": [
+    {
+      "group": {
+        "en": "Subtitles",
+        "nl": "Ondertiteling"
+      },
+      "name": "OpenSubtitles v3",
+      "url": "https://opensubtitles-v3.strem.io/manifest.json",
+      "logo": "https://www.strem.io/images/addons/opensubtitles-logo.png",
+      "resources": "subtitles",
+      "types": "movie, series",
+      "why": {
+        "en": "Subtitles in many languages, Dutch included, for nearly every film and series",
+        "nl": "Ondertitels in veel talen, ook Nederlands, voor bijna elke film en serie"
+      }
+    },
+    {
+      "group": {
+        "en": "Where to watch",
+        "nl": "Waar te zien"
+      },
+      "name": "WatchHub",
+      "url": "https://watchhub.strem.io/manifest.json",
+      "logo": "https://www.strem.io/images/watchhub-logo.png",
+      "resources": "stream",
+      "types": "movie, series",
+      "why": {
+        "en": "Tells whether a title is on Netflix, HBO Max, Prime Video or another service",
+        "nl": "Vertelt of een titel op Netflix, HBO Max, Prime Video of een andere dienst staat"
+      }
+    },
+    {
+      "group": {
+        "en": "Lists",
+        "nl": "Lijsten"
+      },
+      "name": "Streaming Catalogs",
+      "url": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+      "logo": "https://play-lh.googleusercontent.com/TBRwjS_qfJCSj1m7zZB93FnpJM5fSpMA_wUlFDLxWAb45T9RmwBvQd5cWR5viJJOhkI",
+      "resources": "catalog",
+      "types": "movie, series",
+      "why": {
+        "en": "What is popular on Netflix, HBO Max, Disney+, Apple TV+ and more",
+        "nl": "Wat er populair is op Netflix, HBO Max, Disney+, Apple TV+ en meer"
+      }
+    },
+    {
+      "group": {
+        "en": "Lists",
+        "nl": "Lijsten"
+      },
+      "name": "Rotten Tomatoes",
+      "url": "https://7a82163c306e-rottentomatoes.baby-beamup.club/manifest.json",
+      "logo": "",
+      "resources": "catalog",
+      "types": "movie, series",
+      "why": {
+        "en": "Films and series that critics praise, new ones first",
+        "nl": "Films en series waar recensenten enthousiast over zijn, de nieuwste eerst"
+      }
+    },
+    {
+      "group": {
+        "en": "Lists",
+        "nl": "Lijsten"
+      },
+      "name": "Stremboxd",
+      "url": "https://api.stremboxd.com/manifest.json",
+      "logo": "https://api.stremboxd.com/logo.png",
+      "resources": "catalog, meta",
+      "types": "movie",
+      "why": {
+        "en": "What is popular this week on Letterboxd, and its 250 best films",
+        "nl": "Wat deze week populair is op Letterboxd, en de 250 beste films"
+      }
+    },
+    {
+      "group": {
+        "en": "Lists",
+        "nl": "Lijsten"
+      },
+      "name": "Mubi Catalog",
+      "url": "https://mubi2stremio.adiba.ro/manifest.json",
+      "logo": "https://mubi2stremio.adiba.ro/img/mubi2stremio.png",
+      "resources": "catalog",
+      "types": "movie",
+      "why": {
+        "en": "Hundreds of art-house films, chosen by MUBI",
+        "nl": "Honderden filmhuisfilms, gekozen door MUBI"
+      }
+    },
+    {
+      "group": {
+        "en": "Family",
+        "nl": "Familie"
+      },
+      "name": "Channel Rewind",
+      "url": "https://channel-rewind-collection.pages.dev/manifest.json",
+      "logo": "",
+      "resources": "catalog",
+      "types": "movie, series",
+      "why": {
+        "en": "Films and series of Disney, Disney Channel and Pixar",
+        "nl": "Films en series van Disney, Disney Channel en Pixar"
+      }
+    },
+    {
+      "group": {
+        "en": "Family",
+        "nl": "Familie"
+      },
+      "name": "Christmas Movies",
+      "url": "https://cinemeta-catalogs.strem.io/christmaspopular/manifest.json",
+      "logo": "",
+      "resources": "catalog",
+      "types": "movie",
+      "why": {
+        "en": "Fifty Christmas films",
+        "nl": "Vijftig kerstfilms"
+      }
+    },
+    {
+      "group": {
+        "en": "Family",
+        "nl": "Familie"
+      },
+      "name": "Christian Films & Series",
+      "builtin": "faith",
+      "logo": "",
+      "resources": "catalog",
+      "types": "movie, series",
+      "why": {
+        "en": "A catalogue of Christian films and series that keeps itself up to date",
+        "nl": "Een catalogus met christelijke films en series die zichzelf bijhoudt"
+      }
+    },
+    {
+      "group": {
+        "en": "Anime",
+        "nl": "Anime"
+      },
+      "name": "Anime Kitsu",
+      "url": "https://anime-kitsu.strem.fun/manifest.json",
+      "logo": "https://i.imgur.com/7N6XGoO.png",
+      "resources": "catalog, meta, subtitles",
+      "types": "anime, movie, series",
+      "why": {
+        "en": "Popular anime, what airs now, and the best rated",
+        "nl": "Populaire anime, wat er nu loopt, en de best beoordeelde"
+      }
+    }
+  ]
+}
