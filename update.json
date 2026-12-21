@@ -1,14 +1,12 @@
 {
-  "version": "0.1.41",
+  "version": "0.1.42",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "LEFT and RIGHT seek again while the controls are hidden, and show the whole jump with a timeline",
-      "A bigger control bar with clearer icons, also for sources, chapters and channels"
+      "In the player, DOWN selects the progress bar first (seek, OK pauses), then the buttons; UP goes back"
     ],
     "nl": [
-      "LINKS en RECHTS spoelen weer als de knoppen verborgen zijn, en tonen de hele sprong met een tijdbalk",
-      "Een grotere knoppenbalk met duidelijkere iconen, ook voor bronnen, hoofdstukken en zenders"
+      "In de speler kiest OMLAAG eerst de voortgangsbalk (spoelen, OK pauzeert), daarna de knoppen; OMHOOG gaat terug"
     ]
   }
 }
