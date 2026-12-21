@@ -1,12 +1,20 @@
 {
-  "version": "0.1.42",
+  "version": "0.1.43",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "In the player, DOWN selects the progress bar first (seek, OK pauses), then the buttons; UP goes back"
+      "Off-screen posters are freed while scrolling and during playback to keep TV memory low",
+      "Settings > Streaming: optional UPnP setting to open the torrent port on your router",
+      "Skip Intro and credits now fall back to IntroDB and TheIntroDB when Stremio has no timing",
+      "Calendar: BLUE shows a home-network QR code with a phone schedule and .ics download",
+      "HLS streams with several qualities now offer a QUALITY button in the player"
     ],
     "nl": [
-      "In de speler kiest OMLAAG eerst de voortgangsbalk (spoelen, OK pauzeert), daarna de knoppen; OMHOOG gaat terug"
+      "Posters buiten beeld worden vrijgegeven bij scrollen en afspelen om tv-geheugen laag te houden",
+      "Instellingen > Streaming: optionele UPnP-instelling om de torrentpoort op je router te openen",
+      "Intro en aftiteling overslaan valt terug op IntroDB en TheIntroDB als Stremio geen tijden heeft",
+      "Kalender: BLAUW toont een thuisnetwerk-QR-code met telefoonoverzicht en .ics-download",
+      "HLS-streams met meerdere kwaliteiten tonen nu een knop KWALITEIT in de speler"
     ]
   }
 }
