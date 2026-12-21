@@ -1,16 +1,14 @@
 {
-  "version": "0.1.51",
+  "version": "0.1.52",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Fixed 2-worker episode thumbnail pool replaces per-thumbnail threads when scrolling series",
-      "Stale poster and thumbnail jobs are dropped before network/decode when switching screens or profiles",
-      "Proxy connections now use TCP keep-alive and 90 s idle pooling for smoother resume after pauses"
+      "Stream-server disk reads and torrent cleanup now run outside the store lock so slow USB I/O never stalls peers",
+      "App HTTP client now uses TCP_NODELAY, TCP keep-alive and a larger connection pool for faster catalogs and posters"
     ],
     "nl": [
-      "Vaste 2-worker aflevering-miniatuurpool vervangt losse threads bij scrollen door series",
-      "Verouderde poster- en miniatuurtaken worden vóór download/decode overgeslagen bij schermwissel",
-      "Proxy-verbindingen gebruiken TCP keep-alive en 90 s pooling voor soepeler hervatten na pauze"
+      "Schijfleesacties en torrent-opruiming draaien buiten de store-lock zodat trage USB-I/O peers niet blokkeert",
+      "App HTTP-client gebruikt nu TCP_NODELAY, TCP keep-alive en grotere pool voor snellere catalogi en posters"
     ]
   }
 }
