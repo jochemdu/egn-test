@@ -1,16 +1,12 @@
 {
-  "version": "0.1.54",
+  "version": "0.1.55",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Seeking with LEFT and RIGHT arrow keys now shows the seek-bar preview picture too",
-      "Signing in or registering now reports an error if TV storage is full instead of pretending to save",
-      "Internal-only stream-server mode now also recomputes its buffer cap periodically as disk space changes"
+      "Settings > Testing: new Update Channel choice (Main only / Also dev) for signed dev test builds"
     ],
     "nl": [
-      "Spoelen met LINKS en RECHTS toont nu ook het voorvertoningsbeeld boven de voortgangsbalk",
-      "Inloggen of registreren meldt nu een fout bij volle tv-opslag i.p.v. te doen alsof het is opgeslagen",
-      "Interne stream-server herberekent de buffergrens nu ook periodiek als de vrije ruimte verandert"
+      "Instellingen > Testen: nieuw Updatekanaal (Alleen stabiel / Ook dev) voor gesigneerde testversies"
     ]
   }
 }
