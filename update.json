@@ -1,24 +1,16 @@
 {
-  "version": "0.1.37",
+  "version": "0.1.38",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "The colour keys of the remote work now, and RED no longer closes the app",
-      "A stream that does not start: the app tries the next one by itself, up to three",
-      "Settings > Player & TV > Try the Next Stream switches the first off",
-      "A link that stops halfway goes on at the same place, through the app's own server",
-      "A channel or playlist that does not start says so, with another try one press away",
-      "The TV only installs updates that carry our own signature",
-      "What you save stays whole when the power goes, or when the TV is full"
+      "A new add-on shows in the list at once after you install it",
+      "A stream that is too slow for the film: YELLOW offers a lighter one at the same moment",
+      "Torrents: everybody who calls is answered, also after one connection was refused"
     ],
     "nl": [
-      "De gekleurde toetsen van de afstandsbediening werken nu, en ROOD sluit de app niet meer af",
-      "Een stream die niet start: de app probeert vanzelf de volgende, tot drie",
-      "Instellingen > Speler en tv > Volgende stream proberen zet het eerste uit",
-      "Een link die halverwege stopt gaat op dezelfde plek verder, via de eigen server van de app",
-      "Een zender of afspeellijst die niet start meldt dat nu, en je kunt het met één druk opnieuw proberen",
-      "De tv installeert alleen nog updates met onze eigen handtekening",
-      "Wat je bewaart blijft heel als de stroom uitvalt of de tv vol is"
+      "Een nieuwe add-on staat meteen in de lijst nadat je hem hebt geïnstalleerd",
+      "Een stream die te traag is voor de film: GEEL biedt op hetzelfde moment een lichtere aan",
+      "Torrents: iedereen die belt krijgt antwoord, ook nadat één verbinding is geweigerd"
     ]
   }
 }
