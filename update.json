@@ -1,18 +1,14 @@
 {
-  "version": "0.1.39",
+  "version": "0.1.41",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Hold OK on a card (Board, Discover, Library): its menu opens",
-      "The Info key of the remote shows the stream's statistics in the player",
-      "The remote's drift and the tremble after an arrow no longer wake the pointer",
-      "One press of the wheel is one OK, not a click and a key"
+      "LEFT and RIGHT seek again while the controls are hidden, and show the whole jump with a timeline",
+      "A bigger control bar with clearer icons, also for sources, chapters and channels"
     ],
     "nl": [
-      "OK ingedrukt houden op een kaart (Board, Ontdekken, Bibliotheek): het menu opent",
-      "De Info-toets van de afstandsbediening toont in de speler de statistieken van de stream",
-      "Het driften van de afstandsbediening en het trillen na een pijltoets wekken de pointer niet meer",
-      "Eén druk op het wiel is één OK, niet een klik en een toets"
+      "LINKS en RECHTS spoelen weer als de knoppen verborgen zijn, en tonen de hele sprong met een tijdbalk",
+      "Een grotere knoppenbalk met duidelijkere iconen, ook voor bronnen, hoofdstukken en zenders"
     ]
   }
 }
