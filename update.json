@@ -1,18 +1,24 @@
 {
-  "version": "0.1.35",
+  "version": "0.1.37",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "YELLOW in the player, or the new SOURCES button: switch a film to another stream at the same moment",
-      "\"No seeds now\" is only said when enough trackers answered",
-      "Add-ons opens at once, and the public list has all of them",
-      "The Board no longer stops while your Library comes in"
+      "The colour keys of the remote work now, and RED no longer closes the app",
+      "A stream that does not start: the app tries the next one by itself, up to three",
+      "Settings > Player & TV > Try the Next Stream switches the first off",
+      "A link that stops halfway goes on at the same place, through the app's own server",
+      "A channel or playlist that does not start says so, with another try one press away",
+      "The TV only installs updates that carry our own signature",
+      "What you save stays whole when the power goes, or when the TV is full"
     ],
     "nl": [
-      "GEEL in de speler, of de nieuwe knop BRONNEN: ga met een film op hetzelfde punt verder in een andere stream",
-      "\"No seeds now\" staat er alleen nog als genoeg trackers hebben geantwoord",
-      "Add-ons opent meteen, en de openbare lijst is nu compleet",
-      "Het dashboard blijft niet meer hangen terwijl je bibliotheek binnenkomt"
+      "De gekleurde toetsen van de afstandsbediening werken nu, en ROOD sluit de app niet meer af",
+      "Een stream die niet start: de app probeert vanzelf de volgende, tot drie",
+      "Instellingen > Speler en tv > Volgende stream proberen zet het eerste uit",
+      "Een link die halverwege stopt gaat op dezelfde plek verder, via de eigen server van de app",
+      "Een zender of afspeellijst die niet start meldt dat nu, en je kunt het met één druk opnieuw proberen",
+      "De tv installeert alleen nog updates met onze eigen handtekening",
+      "Wat je bewaart blijft heel als de stroom uitvalt of de tv vol is"
     ]
   }
 }
