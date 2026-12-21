@@ -1,16 +1,16 @@
 {
-  "version": "0.1.46",
+  "version": "0.1.47",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Fixed 4-worker poster pool replaces per-poster threads for faster loading and lower RAM",
-      "Per-profile Board snapshot disk cache infrastructure added for faster cold starts",
-      "Unified local home-network web layer across keyboard, calendar QR and bug report pages"
+      "Episode thumbnails in long series now release off-screen textures and free on playback",
+      "Faster peer slot rotation when streaming at full peer capacity (20 s asked / 90 s crowded)",
+      "Stream progress meter now counts only hash-verified complete torrent pieces"
     ],
     "nl": [
-      "Vaste 4-worker posterpool vervangt losse threads voor sneller laden en minder RAM",
-      "Board-snapshot schijfcache per profiel toegevoegd voor snellere koude start",
-      "Gedeelde thuisnetwerk-weblaag voor toetsenbord, kalender-QR en probleemmelding"
+      "Aflevering-miniaturen in lange series geven nu textures buiten beeld en tijdens afspelen vrij",
+      "Snellere peer-rotatie bij volle peer-limiet tijdens streamen (20 s gevraagd / 90 s druk)",
+      "Stream-voortgangsmeter telt nu alleen geverifieerde complete torrent-stukken"
     ]
   }
 }
