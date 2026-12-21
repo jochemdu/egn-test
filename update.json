@@ -1,14 +1,18 @@
 {
-  "version": "0.1.52",
+  "version": "0.1.53",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Stream-server disk reads and torrent cleanup now run outside the store lock so slow USB I/O never stalls peers",
-      "App HTTP client now uses TCP_NODELAY, TCP keep-alive and a larger connection pool for faster catalogs and posters"
+      "Stream-server disk writes now also run outside the store lock so slow USB writeback never freezes reads or stats",
+      "Dead streams (e.g. 410 Gone) now skip subtitle and /opensubHash lookups immediately",
+      "Recent /opensubHash upstream errors are cached for 15 s to avoid hammering failed hosts",
+      "Verbose server logs now filter out noisy hyper_util, h2 and rustls connection pool debug lines"
     ],
     "nl": [
-      "Schijfleesacties en torrent-opruiming draaien buiten de store-lock zodat trage USB-I/O peers niet blokkeert",
-      "App HTTP-client gebruikt nu TCP_NODELAY, TCP keep-alive en grotere pool voor snellere catalogi en posters"
+      "Schrijfacties draaien nu ook buiten de store-lock zodat trage USB-writeback reads en stats niet bevriest",
+      "Dode streams (zoals 410 Gone) slaan ondertitel- en /opensubHash-aanvragen direct over",
+      "Recente /opensubHash-fouten worden 15 s gecachet om kapotte bronnen niet dubbel te belasten",
+      "Uitgebreide serverlogs filteren nu hyper_util-, h2- en rustls-debugregels weg"
     ]
   }
 }
