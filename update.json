@@ -1,18 +1,18 @@
 {
-  "version": "0.1.44",
+  "version": "0.1.45",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Posters load up to three times faster while keeping smooth 60 fps scrolling",
-      "Search results also release off-screen posters to keep memory low",
-      "Faster torrent start and seek recovery on the first 2 MB when a peer stalls",
-      "Hardened local subtitle hashing against foreign LAN addresses"
+      "Episode thumbnails in Series Details load up to three times faster",
+      "Stalled torrent streams reconnect peers faster (3 s dry check, 10 s retry)",
+      "Abandoned half pieces after a seek are released back to the buffer after 3 s",
+      "Minimum torrent buffer size clamped to 64 MB so tiny values cannot thrash pieces"
     ],
     "nl": [
-      "Posters laden tot drie keer sneller terwijl scrollen soepel op 60 fps blijft",
-      "Zoekresultaten geven posters buiten beeld nu ook vrij om geheugen laag te houden",
-      "Snellere torrentstart en herstel bij spoelen op de eerste 2 MB als een peer hapert",
-      "Lokale ondertitel-hashing beveiligd tegen vreemde LAN-adressen"
+      "Aflevering-miniaturen in seriedetails laden tot drie keer sneller",
+      "Haperende torrent-streams bellen peers sneller opnieuw (3 s wachtcheck, 10 s herkansing)",
+      "Halve stukken na het spoelen komen na 3 s weer vrij voor de buffer",
+      "Minimale torrent-buffergrootte op 64 MB gezet zodat kleine waarden geen stukken kunnen wegdrukken"
     ]
   }
 }
