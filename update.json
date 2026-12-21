@@ -1,18 +1,16 @@
 {
-  "version": "0.1.53",
+  "version": "0.1.54",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Stream-server disk writes now also run outside the store lock so slow USB writeback never freezes reads or stats",
-      "Dead streams (e.g. 410 Gone) now skip subtitle and /opensubHash lookups immediately",
-      "Recent /opensubHash upstream errors are cached for 15 s to avoid hammering failed hosts",
-      "Verbose server logs now filter out noisy hyper_util, h2 and rustls connection pool debug lines"
+      "Seeking with LEFT and RIGHT arrow keys now shows the seek-bar preview picture too",
+      "Signing in or registering now reports an error if TV storage is full instead of pretending to save",
+      "Internal-only stream-server mode now also recomputes its buffer cap periodically as disk space changes"
     ],
     "nl": [
-      "Schrijfacties draaien nu ook buiten de store-lock zodat trage USB-writeback reads en stats niet bevriest",
-      "Dode streams (zoals 410 Gone) slaan ondertitel- en /opensubHash-aanvragen direct over",
-      "Recente /opensubHash-fouten worden 15 s gecachet om kapotte bronnen niet dubbel te belasten",
-      "Uitgebreide serverlogs filteren nu hyper_util-, h2- en rustls-debugregels weg"
+      "Spoelen met LINKS en RECHTS toont nu ook het voorvertoningsbeeld boven de voortgangsbalk",
+      "Inloggen of registreren meldt nu een fout bij volle tv-opslag i.p.v. te doen alsof het is opgeslagen",
+      "Interne stream-server herberekent de buffergrens nu ook periodiek als de vrije ruimte verandert"
     ]
   }
 }
