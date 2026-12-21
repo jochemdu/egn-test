@@ -1,18 +1,16 @@
 {
-  "version": "0.1.45",
+  "version": "0.1.46",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Episode thumbnails in Series Details load up to three times faster",
-      "Stalled torrent streams reconnect peers faster (3 s dry check, 10 s retry)",
-      "Abandoned half pieces after a seek are released back to the buffer after 3 s",
-      "Minimum torrent buffer size clamped to 64 MB so tiny values cannot thrash pieces"
+      "Fixed 4-worker poster pool replaces per-poster threads for faster loading and lower RAM",
+      "Per-profile Board snapshot disk cache infrastructure added for faster cold starts",
+      "Unified local home-network web layer across keyboard, calendar QR and bug report pages"
     ],
     "nl": [
-      "Aflevering-miniaturen in seriedetails laden tot drie keer sneller",
-      "Haperende torrent-streams bellen peers sneller opnieuw (3 s wachtcheck, 10 s herkansing)",
-      "Halve stukken na het spoelen komen na 3 s weer vrij voor de buffer",
-      "Minimale torrent-buffergrootte op 64 MB gezet zodat kleine waarden geen stukken kunnen wegdrukken"
+      "Vaste 4-worker posterpool vervangt losse threads voor sneller laden en minder RAM",
+      "Board-snapshot schijfcache per profiel toegevoegd voor snellere koude start",
+      "Gedeelde thuisnetwerk-weblaag voor toetsenbord, kalender-QR en probleemmelding"
     ]
   }
 }
