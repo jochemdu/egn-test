@@ -1,16 +1,16 @@
 {
-  "version": "0.1.50",
+  "version": "0.1.51",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Parallel startup loading (Continue Watching, Live TV and catalogs now fetch simultaneously)",
-      "Board row memory grows on demand in 16-row blocks instead of reserving 64 rows at boot (~4.8 MB saved)",
-      "Spotlight hero artwork loads immediately from cached Board rows on cold boot"
+      "Fixed 2-worker episode thumbnail pool replaces per-thumbnail threads when scrolling series",
+      "Stale poster and thumbnail jobs are dropped before network/decode when switching screens or profiles",
+      "Proxy connections now use TCP keep-alive and 90 s idle pooling for smoother resume after pauses"
     ],
     "nl": [
-      "Parallel laden bij opstart (Verder kijken, Live TV en catalogi halen nu tegelijk op)",
-      "Board-geheugen groeit nu per 16 rijen mee i.p.v. 64 rijen bij opstart (~4,8 MB bespaard)",
-      "Spotlight-achtergrond laadt direct vanuit gecachte Board-rijen bij koude start"
+      "Vaste 2-worker aflevering-miniatuurpool vervangt losse threads bij scrollen door series",
+      "Verouderde poster- en miniatuurtaken worden vóór download/decode overgeslagen bij schermwissel",
+      "Proxy-verbindingen gebruiken TCP keep-alive en 90 s pooling voor soepeler hervatten na pauze"
     ]
   }
 }
