@@ -1,16 +1,18 @@
 {
-  "version": "0.1.47",
+  "version": "0.1.48",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Episode thumbnails in long series now release off-screen textures and free on playback",
-      "Faster peer slot rotation when streaming at full peer capacity (20 s asked / 90 s crowded)",
-      "Stream progress meter now counts only hash-verified complete torrent pieces"
+      "Faster proxy startup buffering (8 MB initial read-ahead, TCP_NODELAY and connection reuse)",
+      "Faster slow-stream detection (8 s start window) so YELLOW offers a lighter source sooner",
+      "Shorter subtitle hash timeouts and skipping unused HLS probe calls reduce playback startup stalls",
+      "High-frequency player buffer logs are filtered out so USB logging does not slow down playback"
     ],
     "nl": [
-      "Aflevering-miniaturen in lange series geven nu textures buiten beeld en tijdens afspelen vrij",
-      "Snellere peer-rotatie bij volle peer-limiet tijdens streamen (20 s gevraagd / 90 s druk)",
-      "Stream-voortgangsmeter telt nu alleen geverifieerde complete torrent-stukken"
+      "Snellere proxy-opstartbuffer (8 MB vooruit lezen, TCP_NODELAY en hergebruik van verbindingen)",
+      "Snellere detectie van trage streams (8 s startvenster) zodat GEEL eerder een lichtere bron aanbiedt",
+      "Kortere ondertitel-hash timeouts en overslaan van ongebruikte HLS-probes verminderen opstarthaperingen",
+      "Hoogfrequente speler-bufferlogs worden gefilterd zodat USB-logging het afspelen niet vertraagt"
     ]
   }
 }
