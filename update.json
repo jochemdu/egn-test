@@ -1,16 +1,18 @@
 {
-  "version": "0.1.38",
+  "version": "0.1.39",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "A new add-on shows in the list at once after you install it",
-      "A stream that is too slow for the film: YELLOW offers a lighter one at the same moment",
-      "Torrents: everybody who calls is answered, also after one connection was refused"
+      "Hold OK on a card (Board, Discover, Library): its menu opens",
+      "The Info key of the remote shows the stream's statistics in the player",
+      "The remote's drift and the tremble after an arrow no longer wake the pointer",
+      "One press of the wheel is one OK, not a click and a key"
     ],
     "nl": [
-      "Een nieuwe add-on staat meteen in de lijst nadat je hem hebt geïnstalleerd",
-      "Een stream die te traag is voor de film: GEEL biedt op hetzelfde moment een lichtere aan",
-      "Torrents: iedereen die belt krijgt antwoord, ook nadat één verbinding is geweigerd"
+      "OK ingedrukt houden op een kaart (Board, Ontdekken, Bibliotheek): het menu opent",
+      "De Info-toets van de afstandsbediening toont in de speler de statistieken van de stream",
+      "Het driften van de afstandsbediening en het trillen na een pijltoets wekken de pointer niet meer",
+      "Eén druk op het wiel is één OK, niet een klik en een toets"
     ]
   }
 }
