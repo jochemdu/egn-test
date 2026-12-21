@@ -1,12 +1,14 @@
 {
-  "version": "0.1.55",
+  "version": "0.1.56",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Settings > Testing: new Update Channel choice (Main only / Also dev) for signed dev test builds"
+      "Rapid LEFT/RIGHT arrow-key seeking now previews smoothly and commits one seek after a 450 ms pause",
+      "Desktop player preview now uses an opaque canvas when hardware punch-through is unavailable"
     ],
     "nl": [
-      "Instellingen > Testen: nieuw Updatekanaal (Alleen stabiel / Ook dev) voor gesigneerde testversies"
+      "Snel spoelen met LINKS/RECHTS toont nu direct preview en voert na 450 ms rust één sprong uit",
+      "Desktop-speler gebruikt nu een donker canvas wanneer hardware-video niet beschikbaar is"
     ]
   }
 }
