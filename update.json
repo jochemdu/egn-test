@@ -1,14 +1,16 @@
 {
-  "version": "0.1.56",
+  "version": "0.1.57",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Rapid LEFT/RIGHT arrow-key seeking now previews smoothly and commits one seek after a 450 ms pause",
-      "Desktop player preview now uses an opaque canvas when hardware punch-through is unavailable"
+      "Press BLUE on any HTTP stream in Details to play that single stream through our stream-server proxy",
+      "Settings > Testing: opt-in Background Preview toggle added (off by default)",
+      "Removed unused have_pieces helper from patched librqbit for cleaner maintenance"
     ],
     "nl": [
-      "Snel spoelen met LINKS/RECHTS toont nu direct preview en voert na 450 ms rust één sprong uit",
-      "Desktop-speler gebruikt nu een donker canvas wanneer hardware-video niet beschikbaar is"
+      "Druk op BLAUW op een HTTP-stream in Details om die losse stream via onze proxy af te spelen",
+      "Instellingen > Testen: opt-in schakelaar voor Achtergrond-voorvertoning toegevoegd (standaard uit)",
+      "Ongebruikte have_pieces-hulpfunctie opgeruimd uit onze gepatchte librqbit"
     ]
   }
 }
