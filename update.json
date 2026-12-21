@@ -1,18 +1,16 @@
 {
-  "version": "0.1.48",
+  "version": "0.1.49",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Faster proxy startup buffering (8 MB initial read-ahead, TCP_NODELAY and connection reuse)",
-      "Faster slow-stream detection (8 s start window) so YELLOW offers a lighter source sooner",
-      "Shorter subtitle hash timeouts and skipping unused HLS probe calls reduce playback startup stalls",
-      "High-frequency player buffer logs are filtered out so USB logging does not slow down playback"
+      "Instant cold-boot Board: cached shelves and local posters appear immediately while refreshing",
+      "Subtitle and hash lookups wait briefly for the first video frame so streams start faster",
+      "Live TV channel and series episode tables now allocate memory only when opened (~5.6 MB RAM saved)"
     ],
     "nl": [
-      "Snellere proxy-opstartbuffer (8 MB vooruit lezen, TCP_NODELAY en hergebruik van verbindingen)",
-      "Snellere detectie van trage streams (8 s startvenster) zodat GEEL eerder een lichtere bron aanbiedt",
-      "Kortere ondertitel-hash timeouts en overslaan van ongebruikte HLS-probes verminderen opstarthaperingen",
-      "Hoogfrequente speler-bufferlogs worden gefilterd zodat USB-logging het afspelen niet vertraagt"
+      "Directe koude start van het Board: gecachte rijen en lokale posters verschijnen meteen tijdens verversen",
+      "Ondertitel- en hash-aanvragen wachten kort op het eerste videobeeld zodat streams sneller starten",
+      "Live TV-zender- en afleveringstabellen reserveren pas geheugen bij openen (~5,6 MB RAM bespaard)"
     ]
   }
 }
