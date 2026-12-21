@@ -1,20 +1,18 @@
 {
-  "version": "0.1.43",
+  "version": "0.1.44",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Off-screen posters are freed while scrolling and during playback to keep TV memory low",
-      "Settings > Streaming: optional UPnP setting to open the torrent port on your router",
-      "Skip Intro and credits now fall back to IntroDB and TheIntroDB when Stremio has no timing",
-      "Calendar: BLUE shows a home-network QR code with a phone schedule and .ics download",
-      "HLS streams with several qualities now offer a QUALITY button in the player"
+      "Posters load up to three times faster while keeping smooth 60 fps scrolling",
+      "Search results also release off-screen posters to keep memory low",
+      "Faster torrent start and seek recovery on the first 2 MB when a peer stalls",
+      "Hardened local subtitle hashing against foreign LAN addresses"
     ],
     "nl": [
-      "Posters buiten beeld worden vrijgegeven bij scrollen en afspelen om tv-geheugen laag te houden",
-      "Instellingen > Streaming: optionele UPnP-instelling om de torrentpoort op je router te openen",
-      "Intro en aftiteling overslaan valt terug op IntroDB en TheIntroDB als Stremio geen tijden heeft",
-      "Kalender: BLAUW toont een thuisnetwerk-QR-code met telefoonoverzicht en .ics-download",
-      "HLS-streams met meerdere kwaliteiten tonen nu een knop KWALITEIT in de speler"
+      "Posters laden tot drie keer sneller terwijl scrollen soepel op 60 fps blijft",
+      "Zoekresultaten geven posters buiten beeld nu ook vrij om geheugen laag te houden",
+      "Snellere torrentstart en herstel bij spoelen op de eerste 2 MB als een peer hapert",
+      "Lokale ondertitel-hashing beveiligd tegen vreemde LAN-adressen"
     ]
   }
 }
