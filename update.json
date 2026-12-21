@@ -1,16 +1,16 @@
 {
-  "version": "0.1.49",
+  "version": "0.1.50",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Instant cold-boot Board: cached shelves and local posters appear immediately while refreshing",
-      "Subtitle and hash lookups wait briefly for the first video frame so streams start faster",
-      "Live TV channel and series episode tables now allocate memory only when opened (~5.6 MB RAM saved)"
+      "Parallel startup loading (Continue Watching, Live TV and catalogs now fetch simultaneously)",
+      "Board row memory grows on demand in 16-row blocks instead of reserving 64 rows at boot (~4.8 MB saved)",
+      "Spotlight hero artwork loads immediately from cached Board rows on cold boot"
     ],
     "nl": [
-      "Directe koude start van het Board: gecachte rijen en lokale posters verschijnen meteen tijdens verversen",
-      "Ondertitel- en hash-aanvragen wachten kort op het eerste videobeeld zodat streams sneller starten",
-      "Live TV-zender- en afleveringstabellen reserveren pas geheugen bij openen (~5,6 MB RAM bespaard)"
+      "Parallel laden bij opstart (Verder kijken, Live TV en catalogi halen nu tegelijk op)",
+      "Board-geheugen groeit nu per 16 rijen mee i.p.v. 64 rijen bij opstart (~4,8 MB bespaard)",
+      "Spotlight-achtergrond laadt direct vanuit gecachte Board-rijen bij koude start"
     ]
   }
 }
