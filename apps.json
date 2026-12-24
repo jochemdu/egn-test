@@ -14,18 +14,18 @@
       "shortDescription": "A native client for Stremio add-ons. Unofficial, not affiliated with Stremio. Test version.",
       "manifest": {
         "id": "stremio-native-fast.app",
-        "version": "0.1.57",
+        "version": "0.1.60",
         "type": "native",
         "title": "Stremio Native",
         "appDescription": "A native client for Stremio add-ons. Unofficial, not affiliated with Stremio. Test version.",
         "iconUri": "https://jochemdu.github.io/egn-test/icon.png",
         "sourceUrl": "https://github.com/jochemdu/egn-test",
         "rootRequired": false,
-        "ipkUrl": "https://jochemdu.github.io/egn-test/stremio-native-fast.app_0.1.57_arm.ipk",
+        "ipkUrl": "https://jochemdu.github.io/egn-test/stremio-native-fast.app_0.1.60_arm.ipk",
         "ipkHash": {
-          "sha256": "b8bfc15e05071114521a04534530cb6d84fdbedc1937ce295a257681a5bbde70"
+          "sha256": "db65b27eebc19ab9fa6f8edfd82f765c7a31a8c9e9879cc0ec5aea32f9531a06"
         },
-        "signature": "000cfe192cc4657e1ebe4f88a83388a82d0f2da73fff02f316c389ef2c67dd1c7b7af0550c376dc84ccff80bd3e73cb44d175bc6236e8571542484be92a80506"
+        "signature": "e355936fed7a9d512c328e83c7bc8187e14af3d1b9cb795d579710123867c1a7b49427fba834453d9355a8e96607ab871ca64fe8247a43d17dbd85c4cbfde00d"
       }
     }
   ]

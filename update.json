@@ -1,16 +1,18 @@
 {
-  "version": "0.1.57",
+  "version": "0.1.60",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Press BLUE on any HTTP stream in Details to play that single stream through our stream-server proxy",
-      "Settings > Testing: opt-in Background Preview toggle added (off by default)",
-      "Removed unused have_pieces helper from patched librqbit for cleaner maintenance"
+      "Continue Watching now shows up to 100 titles instead of 20 (matching official Stremio)",
+      "New-episode notifications now query all installed add-ons supporting lastVideosIds (up to 100 series)",
+      "Fixed Subtitle Background Opacity setting so libass renders a dark backdrop behind subtitles when enabled",
+      "Stream server POST /settings now includes success: true for official Stremio client compatibility"
     ],
     "nl": [
-      "Druk op BLAUW op een HTTP-stream in Details om die losse stream via onze proxy af te spelen",
-      "Instellingen > Testen: opt-in schakelaar voor Achtergrond-voorvertoning toegevoegd (standaard uit)",
-      "Ongebruikte have_pieces-hulpfunctie opgeruimd uit onze gepatchte librqbit"
+      "Verder kijken toont nu tot 100 titels i.p.v. 20 (gelijk aan officiële Stremio)",
+      "Meldingen voor nieuwe afleveringen vragen nu alle add-ons met lastVideosIds (tot 100 series)",
+      "Ondertitel-achtergronddekking werkt nu ook echt: libass tekent een donker kader achter ondertitels",
+      "Stream-server POST /settings geeft nu success: true terug voor officiële Stremio-compatibiliteit"
     ]
   }
 }
