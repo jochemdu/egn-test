@@ -1,18 +1,18 @@
 {
-  "version": "0.1.60",
+  "version": "0.1.61",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Continue Watching now shows up to 100 titles instead of 20 (matching official Stremio)",
-      "New-episode notifications now query all installed add-ons supporting lastVideosIds (up to 100 series)",
-      "Fixed Subtitle Background Opacity setting so libass renders a dark backdrop behind subtitles when enabled",
-      "Stream server POST /settings now includes success: true for official Stremio client compatibility"
+      "Added Audio Delay setting (-1000 to +1000 ms) with live libmpv desktop sync support",
+      "Wired native Trakt API v2 scrobbling on play/pause/stop transitions when credentials are configured",
+      "Backported upstream stremio-core LibraryItemsResponse fix so one malformed cloud item never breaks sync",
+      "Reclaimed up to 8.3 MB of libass RGBA heap and GL subtitle textures when closing the player"
     ],
     "nl": [
-      "Verder kijken toont nu tot 100 titels i.p.v. 20 (gelijk aan officiële Stremio)",
-      "Meldingen voor nieuwe afleveringen vragen nu alle add-ons met lastVideosIds (tot 100 series)",
-      "Ondertitel-achtergronddekking werkt nu ook echt: libass tekent een donker kader achter ondertitels",
-      "Stream-server POST /settings geeft nu success: true terug voor officiële Stremio-compatibiliteit"
+      "Audio-vertraging (-1000 tot +1000 ms) toegevoegd met directe libmpv-ondersteuning op desktop",
+      "Directe Trakt API v2 scrobbling bij afspelen/pauze/stop aangesloten wanneer inloggegevens zijn ingesteld",
+      "Upstream stremio-core fix toegepast zodat één defect cloud-item de bibliotheek-sync niet meer breekt",
+      "Tot 8,3 MB aan libass-geheugen en ondertitel-textures wordt nu direct vrijgegeven bij het sluiten van de speler"
     ]
   }
 }
