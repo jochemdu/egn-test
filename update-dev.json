@@ -1,0 +1,30 @@
+{
+  "version": "0.1.62",
+  "page": "https://github.com/jochemdu/egn-test",
+  "notes": {
+    "en": [
+      "Test version: much of this is new and was tried on a PC only, not yet on a TV",
+      "Sound delay in the player: AUDIO > Sound delay moves the sound earlier or later, for MKV and MP4 films from torrents, links and USB",
+      "Trakt can now keep track of what you watch, with a free key you make yourself: Settings > General > Trakt",
+      "Each profile links its own Trakt account with a code or a QR; watches wait when the network is away",
+      "The Library answers at once: adding, removing and watched marks are saved on the TV and sent to your account in the background",
+      "What you chose for a title comes back: speed, sound and subtitle language, also for the next episode",
+      "A series opens on the episode to go on with, and a film goes on where you were from every screen",
+      "Discover filters by several things at once, and the TV guide shows the whole day",
+      "PLAY only plays and PAUSE only pauses; skip buttons also come from the chapters of the file itself",
+      "A crash leaves a report for the next start, and the log no longer names what plays"
+    ],
+    "nl": [
+      "Testversie: veel hiervan is nieuw en is alleen op een pc geprobeerd, nog niet op een tv",
+      "Geluidsvertraging in de speler: AUDIO > Geluidsvertraging zet het geluid eerder of later, bij MKV- en MP4-films uit torrents, links en USB",
+      "Trakt kan nu bijhouden wat je kijkt, met een gratis sleutel die je zelf maakt: Instellingen > Algemeen > Trakt",
+      "Elk profiel koppelt zijn eigen Trakt-account met een code of QR; meldingen wachten als het netwerk weg is",
+      "De Bibliotheek reageert meteen: toevoegen, verwijderen en gezien-vinkjes worden op de tv bewaard en op de achtergrond naar je account gestuurd",
+      "Wat je voor een titel koos komt terug: snelheid, taal van geluid en ondertitels, ook bij de volgende aflevering",
+      "Een serie opent bij de aflevering waarmee je verdergaat, en een film gaat vanaf elk scherm verder waar je was",
+      "Ontdekken filtert op meerdere dingen tegelijk, en de tv-gids toont de hele dag",
+      "PLAY speelt alleen af en PAUSE pauzeert alleen; knoppen om over te slaan komen ook uit de hoofdstukken van het bestand zelf",
+      "Na een crash blijft er een verslag voor de volgende start, en het logboek noemt niet meer wat er speelt"
+    ]
+  }
+}
