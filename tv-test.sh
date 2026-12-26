@@ -72,7 +72,13 @@ check_app() {
     if [ -x "$APP/bin/ffmpeg" ]; then
         version=$("$APP/bin/ffmpeg" -version 2>&1 < /dev/null | head -n 1 | cut -c1-40)
         case "$version" in
-            "ffmpeg version"*) echo "OK|geluid omzetten kan: $version" ;;
+            "ffmpeg version"*)
+                echo "OK|geluid omzetten kan: $version"
+                if "$APP/bin/ffmpeg" -hide_banner -bsfs 2>/dev/null < /dev/null | grep -q '^ *setts *$'; then
+                    echo "OK|geluid verschuiven kan (Audio Delay)"
+                else
+                    echo "LET OP|deze ffmpeg kan geen geluid verschuiven: Audio Delay ontbreekt in de speler"
+                fi ;;
             *) echo "FOUT|ffmpeg start niet, DTS-geluid omzetten lukt niet: $version" ;;
         esac
     fi
