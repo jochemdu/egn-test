@@ -1,30 +1,26 @@
 {
-  "version": "0.1.62",
+  "version": "0.1.63",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Test version: much of this is new and was tried on a PC only, not yet on a TV",
-      "Sound delay in the player: AUDIO > Sound delay moves the sound earlier or later, for MKV and MP4 films from torrents, links and USB",
-      "Trakt can now keep track of what you watch, with a free key you make yourself: Settings > General > Trakt",
-      "Each profile links its own Trakt account with a code or a QR; watches wait when the network is away",
-      "The Library answers at once: adding, removing and watched marks are saved on the TV and sent to your account in the background",
-      "What you chose for a title comes back: speed, sound and subtitle language, also for the next episode",
-      "A series opens on the episode to go on with, and a film goes on where you were from every screen",
-      "Discover filters by several things at once, and the TV guide shows the whole day",
-      "PLAY only plays and PAUSE only pauses; skip buttons also come from the chapters of the file itself",
-      "A crash leaves a report for the next start, and the log no longer names what plays"
+      "Test version: repairs after the first morning on a TV, tried on a PC only",
+      "The stream list keeps every quality an add-on gives, and has 1080P and 720P next to 4K",
+      "A count and a scroll bar show how many streams there are and where you are",
+      "No more PLAYBACK ERROR for a film with one sound track the TV cannot play: the film just starts",
+      "A torrent where nobody answers is left for the next source by itself, with a line that says why",
+      "A torrent is looked up once instead of three times at the start of a film",
+      "Logs no longer name what you watch, and Settings says which USB stick they are on",
+      "The app also finds a new version on the dev channel when the TV follows it"
     ],
     "nl": [
-      "Testversie: veel hiervan is nieuw en is alleen op een pc geprobeerd, nog niet op een tv",
-      "Geluidsvertraging in de speler: AUDIO > Geluidsvertraging zet het geluid eerder of later, bij MKV- en MP4-films uit torrents, links en USB",
-      "Trakt kan nu bijhouden wat je kijkt, met een gratis sleutel die je zelf maakt: Instellingen > Algemeen > Trakt",
-      "Elk profiel koppelt zijn eigen Trakt-account met een code of QR; meldingen wachten als het netwerk weg is",
-      "De Bibliotheek reageert meteen: toevoegen, verwijderen en gezien-vinkjes worden op de tv bewaard en op de achtergrond naar je account gestuurd",
-      "Wat je voor een titel koos komt terug: snelheid, taal van geluid en ondertitels, ook bij de volgende aflevering",
-      "Een serie opent bij de aflevering waarmee je verdergaat, en een film gaat vanaf elk scherm verder waar je was",
-      "Ontdekken filtert op meerdere dingen tegelijk, en de tv-gids toont de hele dag",
-      "PLAY speelt alleen af en PAUSE pauzeert alleen; knoppen om over te slaan komen ook uit de hoofdstukken van het bestand zelf",
-      "Na een crash blijft er een verslag voor de volgende start, en het logboek noemt niet meer wat er speelt"
+      "Testversie: reparaties na de eerste ochtend op een tv, alleen op een pc geprobeerd",
+      "De streamlijst bewaart elke kwaliteit die een add-on geeft, en heeft 1080P en 720P naast 4K",
+      "Een teller en een schuifbalk tonen hoeveel streams er zijn en waar je bent",
+      "Geen PLAYBACK ERROR meer bij een film met één geluidsspoor dat de tv niet kan afspelen: de film start gewoon",
+      "Een torrent waar niemand reageert wordt vanzelf verlaten voor de volgende bron, met een regel die zegt waarom",
+      "Een torrent wordt één keer opgezocht in plaats van drie keer bij de start van een film",
+      "Logboeken noemen niet meer wat je kijkt, en Instellingen zegt op welke USB-stick ze staan",
+      "De app vindt ook een nieuwe versie op het dev-kanaal als de tv dat volgt"
     ]
   }
 }
