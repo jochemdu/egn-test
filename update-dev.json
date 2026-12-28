@@ -1,26 +1,18 @@
 {
-  "version": "0.1.63",
+  "version": "0.1.64",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Test version: repairs after the first morning on a TV, tried on a PC only",
-      "The stream list keeps every quality an add-on gives, and has 1080P and 720P next to 4K",
-      "A count and a scroll bar show how many streams there are and where you are",
-      "No more PLAYBACK ERROR for a film with one sound track the TV cannot play: the film just starts",
-      "A torrent where nobody answers is left for the next source by itself, with a line that says why",
-      "A torrent is looked up once instead of three times at the start of a film",
-      "Logs no longer name what you watch, and Settings says which USB stick they are on",
-      "The app also finds a new version on the dev channel when the TV follows it"
+      "Test version: BACK opens the menu, tried on a PC only",
+      "BACK opens the menu on every main screen, however far you are into a row; RIGHT goes back to the same film",
+      "BACK in the menu goes to the Board, and there it asks before it closes the app; holding BACK still closes at once",
+      "Torrentio, Comet and Meteor are among the recommended add-ons"
     ],
     "nl": [
-      "Testversie: reparaties na de eerste ochtend op een tv, alleen op een pc geprobeerd",
-      "De streamlijst bewaart elke kwaliteit die een add-on geeft, en heeft 1080P en 720P naast 4K",
-      "Een teller en een schuifbalk tonen hoeveel streams er zijn en waar je bent",
-      "Geen PLAYBACK ERROR meer bij een film met één geluidsspoor dat de tv niet kan afspelen: de film start gewoon",
-      "Een torrent waar niemand reageert wordt vanzelf verlaten voor de volgende bron, met een regel die zegt waarom",
-      "Een torrent wordt één keer opgezocht in plaats van drie keer bij de start van een film",
-      "Logboeken noemen niet meer wat je kijkt, en Instellingen zegt op welke USB-stick ze staan",
-      "De app vindt ook een nieuwe versie op het dev-kanaal als de tv dat volgt"
+      "Testversie: TERUG opent het menu, alleen op een pc geprobeerd",
+      "TERUG opent het menu op elk hoofdscherm, hoe ver je ook in een rij staat; RECHTS gaat terug naar dezelfde film",
+      "TERUG in het menu gaat naar het dashboard en vraagt daar of de app dicht mag; TERUG ingedrukt houden sluit nog steeds meteen",
+      "Torrentio, Comet en Meteor staan bij de aanbevolen add-ons"
     ]
   }
 }
