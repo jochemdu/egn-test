@@ -32,6 +32,51 @@
     },
     {
       "group": {
+        "en": "Torrents",
+        "nl": "Torrents"
+      },
+      "name": "Torrentio",
+      "url": "https://torrentio.strem.fun/manifest.json",
+      "logo": "https://torrentio.strem.fun/images/logo_v1.png",
+      "resources": "stream",
+      "types": "movie, series, anime",
+      "why": {
+        "en": "Finds torrents of films and series in more than 25 sources, all switched on",
+        "nl": "Zoekt torrents van films en series in meer dan 25 bronnen, allemaal aan"
+      }
+    },
+    {
+      "group": {
+        "en": "Torrents",
+        "nl": "Torrents"
+      },
+      "name": "Comet",
+      "url": "https://comet.feels.legal/manifest.json",
+      "logo": "https://raw.githubusercontent.com/g0ldyy/comet/refs/heads/main/comet/assets/icon.png",
+      "resources": "stream",
+      "types": "movie, series, anime",
+      "why": {
+        "en": "Finds torrents of films and series, quickly and with many results",
+        "nl": "Zoekt torrents van films en series, snel en met veel resultaten"
+      }
+    },
+    {
+      "group": {
+        "en": "Torrents",
+        "nl": "Torrents"
+      },
+      "name": "Meteor",
+      "url": "https://meteorfortheweebs.midnightignite.me/manifest.json",
+      "logo": "https://meteorfortheweebs.midnightignite.me/logo.png",
+      "resources": "stream",
+      "types": "movie, series, anime",
+      "why": {
+        "en": "Finds torrents of films, series and anime, and is strict about the right title",
+        "nl": "Zoekt torrents van films, series en anime, en let streng op de juiste titel"
+      }
+    },
+    {
+      "group": {
         "en": "Lists",
         "nl": "Lijsten"
       },
