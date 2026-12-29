@@ -1,18 +1,20 @@
 {
-  "version": "0.1.64",
+  "version": "0.1.65",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Test version: BACK opens the menu, tried on a PC only",
-      "BACK opens the menu on every main screen, however far you are into a row; RIGHT goes back to the same film",
-      "BACK in the menu goes to the Board, and there it asks before it closes the app; holding BACK still closes at once",
-      "Torrentio, Comet and Meteor are among the recommended add-ons"
+      "Test version: one home screen for every theme, tried on a PC only",
+      "The Calendar shows the episodes of your series, and a new row on the Board lists what is coming soon",
+      "Classic Grid and Cinema Hero can do everything the standard theme can, with the menu at the left",
+      "UP to the search field and then RIGHT: the list of themes, and your account",
+      "The menu that BACK opens stays open when the pointer trembles in your hand"
     ],
     "nl": [
-      "Testversie: TERUG opent het menu, alleen op een pc geprobeerd",
-      "TERUG opent het menu op elk hoofdscherm, hoe ver je ook in een rij staat; RECHTS gaat terug naar dezelfde film",
-      "TERUG in het menu gaat naar het dashboard en vraagt daar of de app dicht mag; TERUG ingedrukt houden sluit nog steeds meteen",
-      "Torrentio, Comet en Meteor staan bij de aanbevolen add-ons"
+      "Testversie: één startscherm voor elk thema, alleen op een pc geprobeerd",
+      "De kalender toont de afleveringen van je series, en een nieuwe rij op het dashboard toont wat binnenkort komt",
+      "Classic Grid en Cinema Hero kunnen alles wat het gewone thema kan, met het menu links",
+      "OMHOOG naar het zoekveld en dan RECHTS: de lijst met thema's, en je account",
+      "Het menu dat TERUG opent blijft open als de aanwijzer in je hand trilt"
     ]
   }
 }
