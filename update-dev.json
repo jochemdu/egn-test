@@ -1,20 +1,20 @@
 {
-  "version": "0.1.65",
+  "version": "0.1.66",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Test version: one home screen for every theme, tried on a PC only",
-      "The Calendar shows the episodes of your series, and a new row on the Board lists what is coming soon",
-      "Classic Grid and Cinema Hero can do everything the standard theme can, with the menu at the left",
-      "UP to the search field and then RIGHT: the list of themes, and your account",
-      "The menu that BACK opens stays open when the pointer trembles in your hand"
+      "Test version: a new theme, Film Strip, tried on a PC only",
+      "Film Strip: the chosen film fills the screen, and a strip of film along the bottom holds the row",
+      "To try it: YELLOW on the Board until it is on, or UP to the search field and RIGHT to Themes",
+      "Your own theme stays on until you choose another one",
+      "The buttons on the home screen fit in Dutch"
     ],
     "nl": [
-      "Testversie: één startscherm voor elk thema, alleen op een pc geprobeerd",
-      "De kalender toont de afleveringen van je series, en een nieuwe rij op het dashboard toont wat binnenkort komt",
-      "Classic Grid en Cinema Hero kunnen alles wat het gewone thema kan, met het menu links",
-      "OMHOOG naar het zoekveld en dan RECHTS: de lijst met thema's, en je account",
-      "Het menu dat TERUG opent blijft open als de aanwijzer in je hand trilt"
+      "Testversie: een nieuw thema, Film Strip, alleen op een pc geprobeerd",
+      "Film Strip: de gekozen film vult het scherm, en een filmstrip onderlangs toont de rij",
+      "Proberen: GEEL op het dashboard tot hij aan staat, of OMHOOG naar het zoekveld en RECHTS naar Thema's",
+      "Je eigen thema blijft aan tot je zelf een ander kiest",
+      "De knoppen op het startscherm passen nu ook in het Nederlands"
     ]
   }
 }
