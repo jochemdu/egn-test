@@ -1,20 +1,20 @@
 {
-  "version": "0.1.66",
+  "version": "0.1.67",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Test version: a new theme, Film Strip, tried on a PC only",
-      "Film Strip: the chosen film fills the screen, and a strip of film along the bottom holds the row",
-      "To try it: YELLOW on the Board until it is on, or UP to the search field and RIGHT to Themes",
-      "Your own theme stays on until you choose another one",
-      "The buttons on the home screen fit in Dutch"
+      "Test version: TV channels from your own playlist, and a film strip in a wave. Tried on a PC only",
+      "Live TV: put the address of your playlist (M3U) in Addons > + ADD BY ADDRESS; a TV guide goes in the same field",
+      "Theme Film Strip: Settings > General > Film Strip puts the film in a wave",
+      "Every screen asks less of the TV",
+      "Christian films and series: more titles, and no episodes of another series"
     ],
     "nl": [
-      "Testversie: een nieuw thema, Film Strip, alleen op een pc geprobeerd",
-      "Film Strip: de gekozen film vult het scherm, en een filmstrip onderlangs toont de rij",
-      "Proberen: GEEL op het dashboard tot hij aan staat, of OMHOOG naar het zoekveld en RECHTS naar Thema's",
-      "Je eigen thema blijft aan tot je zelf een ander kiest",
-      "De knoppen op het startscherm passen nu ook in het Nederlands"
+      "Testversie: tv-zenders uit je eigen playlist, en een filmstrip in een golf. Alleen op een pc geprobeerd",
+      "Live tv: vul het adres van je playlist (M3U) in bij Add-ons > + VIA EEN ADRES; een tv-gids kan in hetzelfde veld",
+      "Thema Filmstrip: Instellingen > Algemeen > Filmstrip legt de film in een golf",
+      "Elk scherm vraagt minder van de tv",
+      "Christelijke films en series: meer titels, en geen afleveringen van een andere serie"
     ]
   }
 }
