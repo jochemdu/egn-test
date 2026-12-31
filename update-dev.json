@@ -1,20 +1,20 @@
 {
-  "version": "0.1.67",
+  "version": "0.1.68",
   "page": "https://github.com/jochemdu/egn-test",
   "notes": {
     "en": [
-      "Test version: TV channels from your own playlist, and a film strip in a wave. Tried on a PC only",
-      "Live TV: put the address of your playlist (M3U) in Addons > + ADD BY ADDRESS; a TV guide goes in the same field",
-      "Theme Film Strip: Settings > General > Film Strip puts the film in a wave",
-      "Every screen asks less of the TV",
-      "Christian films and series: more titles, and no episodes of another series"
+      "Test version: a parental PIN that locks what you choose. Tried on a PC only",
+      "Settings > Security > Parental PIN: add-ons, 18+, an age, Live TV, accounts and more",
+      "The kids profile, the TMDB key and Trakt are in Settings > Security now",
+      "A row goes on past 48 titles while you walk to the right",
+      "The film strip lies in a wave, unless you chose a straight one"
     ],
     "nl": [
-      "Testversie: tv-zenders uit je eigen playlist, en een filmstrip in een golf. Alleen op een pc geprobeerd",
-      "Live tv: vul het adres van je playlist (M3U) in bij Add-ons > + VIA EEN ADRES; een tv-gids kan in hetzelfde veld",
-      "Thema Filmstrip: Instellingen > Algemeen > Filmstrip legt de film in een golf",
-      "Elk scherm vraagt minder van de tv",
-      "Christelijke films en series: meer titels, en geen afleveringen van een andere serie"
+      "Testversie: een ouderlijke pincode die op slot zet wat jij kiest. Alleen op een pc geprobeerd",
+      "Instellingen > Beveiliging > Ouderlijke pincode: add-ons, 18+, een leeftijd, live tv, accounts en meer",
+      "Kinderprofiel, TMDB-sleutel en Trakt staan nu bij Instellingen > Beveiliging",
+      "Een rij gaat door na 48 titels als je naar rechts loopt",
+      "De filmstrip ligt in een golf, tenzij je een rechte koos"
     ]
   }
 }
